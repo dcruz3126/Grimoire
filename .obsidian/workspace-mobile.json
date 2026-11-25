@@ -11,14 +11,13 @@
             "id": "3bbe5833427d4d61",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "Obsidian Goals.md",
-                "mode": "source",
-                "source": false
+                "file": "Books/Books.base",
+                "viewName": "View"
               },
-              "icon": "lucide-file",
-              "title": "Obsidian Goals"
+              "icon": "lucide-table",
+              "title": "Books"
             }
           }
         ]
@@ -182,14 +181,17 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "book-search-plus:Create new book note": false
     }
   },
   "active": "3bbe5833427d4d61",
   "lastOpenFiles": [
+    "Obsidian Goals.md",
+    "Attachments/Book covers",
+    "Attachments",
     "Plan.md",
     "Readme.md",
-    "Obsidian Goals.md",
     "Templates/Ingredient Template.md",
     "Templates/Book Note Template.md",
     "Templates/Recipe Template.md",
@@ -217,7 +219,6 @@
     "Potions and Brews",
     "Books/Book Notes/new book note3.md",
     "Books/Book Notes/book note 1 blade.md",
-    "Books/Book Notes/book note red rising.md",
     "Books/Books.base",
     "Books/Book Notes",
     "Books"
