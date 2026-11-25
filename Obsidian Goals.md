@@ -17,7 +17,6 @@
 - areas of life 
 	- beauty
 	- mind
-	- business 
 	- finance 
 	- home
 	- fun & ent 
