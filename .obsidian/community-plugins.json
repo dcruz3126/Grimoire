@@ -1,11 +1,6 @@
 [
+  "onednd-character-sheet",
   "css-editor",
-  "obsidian-git",
-<<<<<<< main
-  "tmayoff-meals",
-  "book-search-plus"
-=======
-  "tmayoff-meals",
-  "table-editor-obsidian"
->>>>>>> origin/main
+  "table-editor-obsidian",
+  "obsidian-git"
 ]
