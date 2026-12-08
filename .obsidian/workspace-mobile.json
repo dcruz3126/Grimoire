@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "The Bullshit.md",
+                "file": "Potions and Brews/Shopping List.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Bullshit"
+              "title": "Shopping List"
             }
           }
         ],
@@ -120,8 +120,7 @@
         }
       }
     ],
-    "currentTab": 0,
-    "pinned": true
+    "currentTab": 0
   },
   "right": {
     "id": "55c5fda1fe213a53",
@@ -224,9 +223,13 @@
   },
   "active": "e0e5e8672b091b48",
   "lastOpenFiles": [
-    "Readme.md",
+    "Potions and Brews/Meal Plan To Do.md",
+    "Potions and Brews/Meal Plan.md",
+    "Potions and Brews/Shopping List.md",
     "Human Design.md",
+    "Attachments/Pasted image 20261208140643.png",
     "The Bullshit.md",
+    "Readme.md",
     "Instructions.md",
     "Inbox",
     "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
@@ -239,14 +242,11 @@
     "Archive/Osint/Person- Denise Cruz.md",
     "Archive/Osint/Person- Bianca Caban.md",
     "To Do.base",
-    "Potions and Brews/Meal Plan To Do.md",
     "Obsidian Goals.md",
     "Templates/Book Note Template.md",
     "Templates/Book Template.md",
     "Templates/Ingredient Template.md",
     "Templates/Recipe Template.md",
-    "Potions and Brews/Shopping List.md",
-    "Potions and Brews/Meal Plan.md",
     "Areas Of Life",
     "Business/Amazon KDP",
     "Business",
