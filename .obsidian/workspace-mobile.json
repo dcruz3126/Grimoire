@@ -1,14 +1,28 @@
 {
   "main": {
-    "id": "fd34fda0a2cde568",
+    "id": "ff9fbd6ce507b56e",
     "type": "split",
     "children": [
       {
-        "id": "ae458a48342a8f73",
+        "id": "d9de5e249eabce41",
         "type": "tabs",
         "children": [
           {
-            "id": "015bfa13bb83c78b",
+            "id": "be2ad2343a513e11",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Potions and Brews/Shopping List.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Shopping List"
+            }
+          },
+          {
+            "id": "e0e5e8672b091b48",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -21,17 +35,18 @@
               "title": "Shopping List"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "a6022ac1634630c3",
+    "id": "727012c8bfae0370",
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "bf826fc454674b8a",
+        "id": "3c480fa320716edb",
         "type": "leaf",
         "state": {
           "type": "file-explorer",
@@ -46,7 +61,7 @@
         }
       },
       {
-        "id": "6fb4e82ec62f102f",
+        "id": "5eb60f4006e000c1",
         "type": "leaf",
         "state": {
           "type": "search",
@@ -63,7 +78,7 @@
         }
       },
       {
-        "id": "aca77d9e2dfba2ec",
+        "id": "5e2ee7b4b69e4e4f",
         "type": "leaf",
         "state": {
           "type": "tag",
@@ -78,7 +93,20 @@
         }
       },
       {
-        "id": "ff719ae2e396c354",
+        "id": "e920b633a1d64546",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      },
+      {
+        "id": "1d8ded0a8c49734c",
         "type": "leaf",
         "state": {
           "type": "all-properties",
@@ -90,34 +118,21 @@
           "icon": "lucide-archive",
           "title": "All properties"
         }
-      },
-      {
-        "id": "1ad8b0f7b14c1529",
-        "type": "leaf",
-        "state": {
-          "type": "bookmarks",
-          "state": {
-            "showSearch": false,
-            "searchQuery": ""
-          },
-          "icon": "lucide-bookmark",
-          "title": "Bookmarks"
-        }
       }
     ],
     "currentTab": 0
   },
   "right": {
-    "id": "2a7c2a48f186b360",
+    "id": "55c5fda1fe213a53",
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "c5fa53925588c837",
+        "id": "01800f2d7f962042",
         "type": "leaf",
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Plan.md",
+            "file": "Databases/Books.base",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -131,12 +146,12 @@
         }
       },
       {
-        "id": "c6876778e422da26",
+        "id": "6aeefa011649111a",
         "type": "leaf",
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Plan.md",
+            "file": "Obsidian Second Brain.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -145,12 +160,12 @@
         }
       },
       {
-        "id": "8faef78ab9f83f6a",
+        "id": "80a1f4935d95428c",
         "type": "leaf",
         "state": {
           "type": "outline",
           "state": {
-            "file": "Plan.md",
+            "file": "The Bullshit.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -160,17 +175,7 @@
         }
       },
       {
-        "id": "7c24d102836a5e4f",
-        "type": "leaf",
-        "state": {
-          "type": "git-view",
-          "state": {},
-          "icon": "git-pull-request",
-          "title": "Source Control"
-        }
-      },
-      {
-        "id": "72abaed9d067b18f",
+        "id": "ec4de7b9c7e8ae85",
         "type": "leaf",
         "state": {
           "type": "git-history-view",
@@ -180,7 +185,17 @@
         }
       },
       {
-        "id": "94a2531c0177cd27",
+        "id": "bf7618f53cf66fa0",
+        "type": "leaf",
+        "state": {
+          "type": "git-view",
+          "state": {},
+          "icon": "git-pull-request",
+          "title": "Source Control"
+        }
+      },
+      {
+        "id": "fdc28d713cd2b015",
         "type": "leaf",
         "state": {
           "type": "advanced-tables-toolbar",
@@ -190,60 +205,60 @@
         }
       }
     ],
-    "currentTab": 5
+    "currentTab": 4
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
+      "obsidian-git:Open Git source control": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "onednd-character-sheet:Create Character sheet": false,
       "css-editor:Open CSS editor quick switcher": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-git:Open Git source control": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "015bfa13bb83c78b",
+  "active": "e0e5e8672b091b48",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261208140643.png",
-    "Books/Books.base",
-    "Potions and Brews/Meal Plan To Do.md",
-    "To Do.base",
-    "The Bullshit.md",
-    "Instructions.md",
-    "Human Design.md",
-    "Obsidian Goals.md",
-    "Attachments/Book covers",
-    "Attachments",
-    "Plan.md",
-    "Readme.md",
-    "Templates/Ingredient Template.md",
-    "Templates/Book Note Template.md",
-    "Templates/Recipe Template.md",
-    "Templates/Book Template.md",
-    "Templates",
-    "Archive/Osint/Person- Denise Cruz.md",
-    "Archive/Osint/Untitled.md",
-    "Archive/Osint/2024-12-15.md",
-    "Archive/Osint/Person- Bianca Caban.md",
-    "Archive/Osint/Person- Mishel Lopez.md",
-    "Archive/Osint",
-    "Archive",
-    "Potions and Brews/Recipes/Sofrito.md",
-    "Potions and Brews/Recipes/Masa de Pasteles.md",
     "Potions and Brews/Recipes/Sofrito 2.md",
-    "Potions and Brews/Recipes/Pasteles.md",
-    "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
     "Potions and Brews/Recipes/Pasteles 2.md",
-    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
     "Potions and Brews/Recipes/Carne Guisada 2.md",
+    "Plan.md",
+    "Potions and Brews/Meal Plan To Do.md",
+    "Potions and Brews/Shopping List.md",
+    "Potions and Brews/Meal Plan.md",
+    "Human Design.md",
+    "Attachments/Pasted image 20261208140643.png",
+    "The Bullshit.md",
+    "Readme.md",
+    "Instructions.md",
+    "Inbox",
+    "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
+    "Potions and Brews/Recipes/Sofrito.md",
+    "Potions and Brews/Recipes/Pasteles.md",
+    "Potions and Brews/Recipes/Masa de Pasteles.md",
     "Potions and Brews/Recipes/Carne Guisada.md",
-    "Potions and Brews/Recipes",
+    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
+    "Archive/Osint/Person- Mishel Lopez.md",
+    "Archive/Osint/Person- Denise Cruz.md",
+    "Archive/Osint/Person- Bianca Caban.md",
+    "To Do.base",
+    "Obsidian Goals.md",
+    "Templates/Book Note Template.md",
+    "Templates/Book Template.md",
+    "Templates/Ingredient Template.md",
+    "Templates/Recipe Template.md",
+    "Areas Of Life",
+    "Business/Amazon KDP",
+    "Business",
     "Potions and Brews",
-    "Books/Book Notes"
+    "Templates 2/Recipe Template 2.md",
+    "Archive",
+    "Grimoire.git/HEAD",
+    "Grimoire.git/config",
+    "Grimoire.git/refs/tags"
   ]
 }
