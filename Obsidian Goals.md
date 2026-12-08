@@ -20,7 +20,6 @@
 		- makeup
 		- clothes
 	- mind
-	- business 
 	- finance 
 	- home
 	- fun & ent 
@@ -29,3 +28,4 @@
 - 
 
 
+Youtube channel ideas
