@@ -12,6 +12,9 @@ carrots .89
 Badia packets .89
 Flour 2/5
 **Greek** yogurt 32 oz 6.99 
+cream of coconut 2/4 
+Goya coconut milk  2.19
+
 
 
 ### Supermax Tuesday
