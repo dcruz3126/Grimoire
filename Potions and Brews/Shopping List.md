@@ -16,20 +16,20 @@
 
 ### Supermax Tuesday
 - [ ] Bleach 2.19
-- [ ] Goya cans beans  .75
-- [ ] **Repollo** verde .57
-- [ ] Mayo 3.89
-- [ ] Tuna couple cans 5/5
-- [ ] Tomato sauce .35
-- [ ] Dole potatoes? 2/5
+- [x] Goya cans beans  .75
+- [x] **Repollo** verde .57
+- [x] Mayo 3.89
+- [x] Tuna couple cans 5/5
+- [x] Tomato sauce .35
+- [x] Dole potatoes? 2/5
 - [ ] Farina 2/6
 
 ### Pueblo
 - [ ] **Impossible** blocks 7.99
 - [ ] Gm cereals 2.99
-- [ ] Moro peppers 1.49 
-- [ ] Badia packs .89
-- [ ] Onions 2lbs .99
+- [x] Moro peppers 1.49 
+- [x] Badia packs .89
+- [x] Onions 2lbs .99
 
 
 ### Walmart
@@ -43,19 +43,19 @@
 - [ ] Corn starch
 - [ ] frozen cauliflower
 - [ ] crushed tomatoes? vodka sauce
-- [ ] hawaiian hamburger buns
+- [x] hawaiian hamburger buns
 - [ ] oatmeal
 - [ ] dulzura natural whole cashews 
 ![[Pasted image 20261208140643.png]]
 
 ### Sams 
 - [ ] Oat milk 
-- [ ] Water 
-- [ ] brocolli?
-- [ ] Mushrooms?
-- [ ] Beef
+- [x] Water 
+- [x] brocolli?
+- [x] Mushrooms?
+- [x] Beef
 - [ ] Spinach
-- [ ] Potatoes
+- [x] Potatoes
 - [ ] Sweet potatoes
 
 
