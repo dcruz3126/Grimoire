@@ -13,3 +13,5 @@ timing and freshness should be taken into account somehow if multiple recipes ha
 also highlight refrigerated vs frozen vs pantry items
 
 right now i have a salad as a meal plan ingredient, but i dont need those ingredients until the day, or day before im going to make it.
+
+I want a views of meals in the plan and whether or not its ready to make / i have what i need
