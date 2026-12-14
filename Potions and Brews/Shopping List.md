@@ -124,3 +124,7 @@ cauliflower
 stone fire naan bread
 green beans 
 peas 
+
+### Vegan
+Breakfast potatoes (onions, mushrooms)
+Tofu scramble?
