@@ -7,10 +7,11 @@ cannelini soup?
 pepper steak soya tvp
 red and brown lentils
 tofu 
-
+easy snacks/ desserts 
+[bang bang brocolli](https://youtu.be/qmUG1ghjoW0?is=yD_CaUL6WGLNwDNn)
 
 ### Meals
-
+cabbage soup
 Mushroom gravy 
 Vodka sauce 
 Empanadas/ rellenos de papa/ alcapurrias/ yuca empanadas
