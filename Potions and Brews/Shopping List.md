@@ -1,9 +1,9 @@
 
 ### Econo
-- [ ] **Kraft** blocks 2/5
+- [x] **Kraft** blocks 2/5
 - [ ] Badia packs 5/5 
-- [ ] **Extra** firm tofu 2.98 x2
-- [ ] Lemon/lime 
+- [x] **Extra** firm tofu 2.98 x2
+- [x] Lemon/lime 
 - [ ] Empanada shells
 
 ### Selectos
@@ -15,36 +15,52 @@
 
 
 ### Supermax Tuesday
-- [ ] Bleach 2.19
+- [x] Bleach 2.19
 - [x] Goya cans beans  .75
 - [x] **Repollo** verde .57
 - [x] Mayo 3.89
 - [x] Tuna couple cans 5/5
 - [x] Tomato sauce .35
 - [x] Dole potatoes? 2/5
-- [ ] Farina 2/6
+- [x] Farina 2/6
 
 ### Pueblo
-- [ ] **Impossible** blocks 7.99
-- [ ] Gm cereals 2.99
+- [x] **Impossible** blocks 7.99
+- [x] Gm cereals 2.99
 - [x] Moro peppers 1.49 
 - [x] Badia packs .89
 - [x] Onions 2lbs .99
 
 
+
+### Needed 
+- [ ] alcapurrias - Guineos, yuca
+- [ ] 1 plant based meat (burger, sausage, **meatballs**)
+- [ ] falafal herbs - jalapeno, coriander 
+- [x] coconut milk
+- [ ] salad - lettuce, tomato , spinach , cilantro, avocados
+- [ ] tahini
+
+- [ ] sancocho - corn, malanga, batata, yuca, 
+- [x] vegetables - for fried rice and rice with vegetables 
+- [ ] cauliflower
+- [ ] stone fire naan bread
+- [x] green beans 
+- [x] peas 
+
 ### Walmart
-- [ ] Hot sauce
-- [ ] Oil?
-- [ ] Bbq sauce - brown sugar hickory smoked?
-- [ ] Pasta - elbows, rotini, penne
-- [ ] Rice krispies - 6 pack small boxes
-- [ ] Seasonings - onlon/garlic/Adobo?
-- [ ] Soy sauce
-- [ ] Corn starch
+- [x] Hot sauce
+- [x] Oil?
+- [x] Bbq sauce - brown sugar hickory smoked?
+- [x] Pasta - elbows, rotini, penne
+- [x] Rice krispies - 6 pack small boxes
+- [x] Seasonings - onlon/garlic/Adobo?
+- [x] Soy sauce
+- [x] Corn starch
 - [ ] frozen cauliflower
-- [ ] crushed tomatoes? vodka sauce
+- [x] crushed tomatoes? vodka sauce
 - [x] hawaiian hamburger buns
-- [ ] oatmeal
+- [x] oatmeal
 - [ ] dulzura natural whole cashews 
 ![[Pasted image 20261208140643.png]]
 
@@ -86,7 +102,7 @@ Mushroom gravy
 Vodka sauce 
 Empanadas/ rellenos de papa/ alcapurrias/ yuca empanadas
 Falafal 
-Another tofu recipe (air fryer?)
+Another tofu recipe (air fryer, marry me)
 Chili
 Rice a few ways
 - rice and lentils - [One Pot lentil and rice recipe](https://youtu.be/1dWqQirbsK4?is=6wsq3qawwqNc5jy6)
