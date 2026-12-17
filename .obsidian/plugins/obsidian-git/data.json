@@ -1,5 +1,5 @@
 {
-  "commitMessage": "vault backup: {{date}}",
+  "commitMessage": "Big D: {{date}} ",
   "autoCommitMessage": "Vault Backup: {{numFiles}} files on {{date}}",
   "commitMessageScript": "",
   "commitDateFormat": "MM-DD-YYYY HH:mm",
