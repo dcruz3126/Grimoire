@@ -25,6 +25,15 @@ Salmon x 5
 - [ ] Elbows
 - [ ] Spaghetti
 
+Frozen
+- [ ] Peas and carrots
+- [ ] Spinach
+- [ ] Cauliflower
+- [ ] Mixed vegetables
+- [ ] Cut green beans
+- [ ] Broccoli x 3
+- [ ] Impossible meat x2
+- [ ] Tilapia
 
 
 category 
