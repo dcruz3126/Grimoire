@@ -2,11 +2,12 @@
 type: recipe
 category: Ingredient
 rcp_cuisine: Puerto Rican
-rcp_diet:
-status: Complete
+rcp_tags:
+status: Not Tested
 rcp_cook_time:
 rcp_difficulty: Easy
 added: 01/37/26 05:37
+rcp_related:
 ---
 ## Ingredients
 
@@ -22,18 +23,18 @@ added: 01/37/26 05:37
 1. Peel and chop ingredients
 2. Blend until chunky
 
-## Sources
+## Notes
+
+### Sources
 
 1. https://youtu.be/FgPb2r7E1Gc?is=YckqRyKikeqc2DDr
-2. 
-## Development Notes
-
-### Version 1 - Date
+### Development Notes
+#### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added 01/37/26 05:37
+Added: 12/26/26

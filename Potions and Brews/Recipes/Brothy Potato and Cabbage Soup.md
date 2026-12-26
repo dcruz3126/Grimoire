@@ -1,70 +1,16 @@
 ---
 type: recipe
 category: Main Dish
+status: Complete
+rcp_cook_time: 45
 rcp_cuisine:
-rcp_diet: Easy
-status: Testing
-rcp_cook_time: "10"
-rcp_difficulty:
-added: 10/11/26 02:01
+rcp_difficulty: Easy
+rcp_tags:
+rcp_related:
 ---
 
 ![Hodekål](https://images.openai.com/static-rsc-4/bRSy37WqV2A_HzayaW2hRez3LW2IX8sNawEtF73pPOHPu6DUG-BV1K1F1M1ykSaDZwO1amQlQrZmr6uajMkWnqU9hfOaoYINGEon1vhKnuLg5aj-uY064Z5Abm1JHvU5XBsv7Q1xHE5wRLZDORqzu-zHhGSOtYtnX4RYNMZeNxw?purpose=inline)
 
-
-
-
-
-
-###### Status
-```meta-bind
-INPUT[select(
-  option(Saved),
-  option(Developing),
-  option(Testing),
-  option(Complete),
-  option(Favorite),
-  option(Abandoned)
-):status]
-```
-###### Diet
-```meta-bind
-INPUT[select(
-  option(Vegan),
-  option(Mini)
-):diet]
-```
-
-Cuisine
-```meta-bind
-INPUT[select(
-  option(Puerto Rican),
-  option(Mexican),
-  option(Indian/Thai),
-  option(Chinese),
-  option(Italian)
-):cuisine]
-```
-Meal
-```meta-bind
-INPUT[select(
-  option(Breakfast),
-  option(Main Dish),
-  option(Side Dish),
-  option(Ingredient),
-  option(Dessert),
-  option(Baking)
-):category]
-```
-
-Difficulty
-```meta-bind
-INPUT[select(
-  option(Easy),
-  option(Medium),
-  option(Hard)
-):diet]
-```
 
 
 ## Ingredients
@@ -80,6 +26,7 @@ INPUT[select(
 - 2 lb potatoes, cut into 1-inch cubes
 - 2 medium carrots, sliced
 - ¼ large head of cabbage, thinly sliced (about 3–4 cups)
+- (Optional) 1 can of any white bean
 - Salt to taste, added at the end
 
 ## Instructions
@@ -91,7 +38,23 @@ INPUT[select(
 5. Stir in the cabbage and continue simmering for 12–18 minutes, until the potatoes and carrots are fork-tender but still hold their shape.
 6. Remove the bay leaf. Taste the broth and add salt if needed. If the broth has reduced too much, add a little hot water and adjust the seasoning.
 
-## GPT Notes
+## Notes
+
+### Sources
+
+1. [mattorget.no](https://mattorget.no/produkter/hodekaal)
+2. Chat gpt - “recipe ideas writing”
+### Development Notes
+#### Version 1 
+
+**Changes:**
+I added half a can of beans to leftovers. Worth trying with recipe
+**Result:**
+
+### General Notes
+
+Added 10/11/26
+#### GPT Notes
 
 ###### How to keep it brothy and chunky
 
@@ -108,20 +71,6 @@ INPUT[select(
 - Freezer: Freeze portions in airtight containers for up to 2–3 months for best quality. Potatoes may soften slightly after thawing.
 
 Expected result: Six servings of light, savory soup that you can eat as-is or turn into a heartier bean-and-vegetable meal the next day.
-## Sources
 
-1. [mattorget.no](https://mattorget.no/produkter/hodekaal)
-2. Chat gpt - “recipe ideas writing”
-## Development Notes
-
-#### Version 1 
-
-**Changes:**
-
-**Result:**
-
-## Notes
-
-Added 10/11/26 02:01
 
 

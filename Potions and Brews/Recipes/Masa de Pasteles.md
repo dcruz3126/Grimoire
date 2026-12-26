@@ -1,12 +1,14 @@
 ---
 type: recipe
 category: Ingredient
-rcp_cuisine: Puerto Rican
-rcp_diet:
-status: Testing
+status: Complete
 rcp_cook_time:
+rcp_cuisine: Puerto Rican
 rcp_difficulty:
-added: 09/10/26 10:31
+rcp_tags:
+rcp_related:
+  - "[[Pasteles]]"
+  - "[[Carne Guisada]]"
 ---
 ## Ingredients
 
@@ -24,69 +26,19 @@ added: 09/10/26 10:31
 3. Add sauce from [[Carne Guisada]]
 4. Season to taste
 
-## Sources
+
+## Notes
+
+### Sources
 
 1. 
-## Development Notes
-
+### Development Notes
 #### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added 09/10/26 10:31
-
-###### Status
-```meta-bind
-INPUT[select(
-  option(Saved),
-  option(Developing),
-  option(Testing),
-  option(Complete),
-  option(Favorite),
-  option(Abandoned)
-):status]
-```
-###### Diet
-```meta-bind
-INPUT[select(
-  option(Vegan),
-  option(Mini)
-):diet]
-```
-
-Cuisine
-```meta-bind
-INPUT[select(
-  option(Puerto Rican),
-  option(Mexican),
-  option(Indian/Thai),
-  option(Chinese),
-  option(Italian)
-):cuisine]
-```
-Meal
-```meta-bind
-INPUT[select(
-  option(Breakfast),
-  option(Main Dish),
-  option(Side Dish),
-  option(Ingredient),
-  option(Dessert),
-  option(Baking)
-):category]
-```
-
-Difficulty
-```meta-bind
-INPUT[select(
-  option(Easy),
-  option(Medium),
-  option(Hard)
-):diet]
-```
-
-
+Added: 12/26/26

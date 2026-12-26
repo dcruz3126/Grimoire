@@ -2,7 +2,7 @@
 type: recipe
 category:
 rcp_cuisine:
-rcp_diet:
+rcp_tags:
 status:
 rcp_cook_time:
 rcp_difficulty:

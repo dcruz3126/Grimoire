@@ -1,63 +1,13 @@
 ---
 type: recipe
-category:
-rcp_cuisine:
-rcp_diet:
-status:
+category: Main Dish
+status: Not Tested
 rcp_cook_time:
-rcp_difficulty:
-added: 10/11/26 02:20
+rcp_cuisine:
+rcp_difficulty: Easy
+rcp_tags:
+rcp_related:
 ---
-###### Status
-```meta-bind
-INPUT[select(
-  option(Saved),
-  option(Developing),
-  option(Testing),
-  option(Complete),
-  option(Favorite),
-  option(Abandoned)
-):status]
-```
-###### Diet
-```meta-bind
-INPUT[select(
-  option(Vegan),
-  option(Mini)
-):diet]
-```
-
-Cuisine
-```meta-bind
-INPUT[select(
-  option(Puerto Rican),
-  option(Mexican),
-  option(Indian/Thai),
-  option(Chinese),
-  option(Italian)
-):cuisine]
-```
-Meal
-```meta-bind
-INPUT[select(
-  option(Breakfast),
-  option(Main Dish),
-  option(Side Dish),
-  option(Ingredient),
-  option(Dessert),
-  option(Baking)
-):category]
-```
-
-Difficulty
-```meta-bind
-INPUT[select(
-  option(Easy),
-  option(Medium),
-  option(Hard)
-):diet]
-```
-
 
 Stovetop · One pot · About 40–50 minutes · 4–6 servings
 
@@ -104,17 +54,19 @@ Optional — add beans directly to the stew
 - Leftovers: Refrigerate promptly in shallow containers and use within 3–4 days. Reheat until steaming hot, adding a little water if the sauce has thickened.
 - For Wednesday and Thursday: Make the full batch Wednesday and refrigerate the Thursday portion promptly. Keep rice stored separately if serving it on both days.
 
-## Sources
 
-1. chat gpt - recipe ideas writing
-## Development Notes
+## Notes
 
+### Sources
+
+1. chat gpt - recipe ideas writing 
+### Development Notes
 #### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added 10/11/26 02:20
+Added: 12/26/26

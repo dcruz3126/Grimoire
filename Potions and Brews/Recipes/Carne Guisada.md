@@ -1,17 +1,20 @@
 ---
 type: recipe
-category: Meal
-rcp_cuisine: Puerto Rican
-rcp_diet: Easy
-status: Saved
+category: Main Ingredient
+status: Complete
 rcp_cook_time:
+rcp_cuisine: Puerto Rican
 rcp_difficulty:
-added: 01/15/26 02:15
+rcp_tags:
+  - Instapot
+rcp_related:
+  - "[[Pasteles]]"
+  - "[[Masa de Pasteles]]"
 ---
 ## Ingredients
 
 - 3lbs Pernil
-- 3/4 tbsp Adobo
+- 3/4 tbsp
 - 2 tbsp Sazon
 - 1 tbsp minced garlic
 - 3 tbsp achiote
@@ -27,20 +30,20 @@ added: 01/15/26 02:15
 4. Add tomato sauce and chicken stock, taste for salt. 
 5. Cook in instapot for 3 min
 6. Add potatoes, cook 3 more min.
+7. Without potatoes - cook in instapot for 5 minutes.
+## Notes
 
-## Sources
+### Sources
 
 1. Estilo de Misi - :55-2:15
 	1. https://youtu.be/g9YdQHhitPs?is=TZ2OvaqcWP2voayM
-	
-## Development Notes
-
-### Version 1 - Date
+### Development Notes
+#### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added 01/15/26 02:15
+Added: 10/26/26

@@ -7,6 +7,7 @@
     "minimum": "number",
     "added": "datetime",
     "rcp_cook_time": "number",
-    "rcp_related": "multitext"
+    "rcp_related": "multitext",
+    "rcp_TAGS": "multitext"
   }
 }

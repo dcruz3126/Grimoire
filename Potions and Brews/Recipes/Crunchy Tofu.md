@@ -1,12 +1,12 @@
 ---
 type: recipe
 category: Main Ingredient
-rcp_cuisine: Asian
-rcp_diet:
 status: Not Tested
 rcp_cook_time:
+rcp_cuisine: Asian
 rcp_difficulty: Easy
-added: 2026-12-14 19:28
+rcp_tags:
+rcp_related:
 ---
 
 ## Ingredients
@@ -28,17 +28,19 @@ added: 2026-12-14 19:28
 3. Coat in seasoning mix
 4. Pan fry until browned and crispy
 
-## Sources
+## Notes
+
+### Sources
 
 1. [Fav tofu recipe](https://youtube.com/shorts/kG1RO06L4ck?is=_PS8bbB6o-nYhBp-)
-## Development Notes
 
+### Development Notes
 #### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added 2026-12-14 19:28
+Added: 12/14/26

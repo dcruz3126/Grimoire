@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Potions and Brews/12-26 Meal Plan.md",
+                "file": "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "12-26 Meal Plan"
+              "title": "Stewed Cabbage and Potatoes"
             }
           },
           {
@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Potions and Brews/Recipes/Masa de Pasteles.md",
+                "file": "Templates/Recipe Template.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Masa de Pasteles"
+              "title": "Recipe Template"
             }
           }
         ]
@@ -171,7 +171,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "The Bullshit.md",
+            "file": "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -223,7 +223,7 @@
         }
       }
     ],
-    "currentTab": 4
+    "currentTab": 2
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -242,27 +242,27 @@
   },
   "active": "c78ea51ddf75b04f",
   "lastOpenFiles": [
-    "Templates/Recipe Template.md",
-    "Potions and Brews/Meal Plans",
+    "Potions and Brews/Recipes/Sofrito.md",
+    "Potions and Brews/Recipes/Pasteles.md",
+    "Potions and Brews/Recipes/Mushroom Gravy.md",
     "Potions and Brews/Recipes/Masa de Pasteles.md",
     "Potions and Brews/Recipes/Crunchy Tofu.md",
+    "Templates/Recipe Template.md",
     "Potions and Brews/Recipes/Carne Guisada.md",
-    "Templates/Recipe Template (old).md",
+    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
     "Potions and Brews/Recipes/Bang Bang Shrimp.md",
-    "Potions and Brews/12-26 Meal Plan.md",
-    "Potions and Brews/Meal Plan Kanban Notes.md",
+    "Potions and Brews/Meal Plans/Meal Plan Kanban Notes.md",
+    "Potions and Brews/Meal Plans/12-26 Meal Plan.md",
+    "Potions and Brews/Meal Plans",
+    "Templates/Recipe Template (old).md",
     "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
-    "Potions and Brews/Recipes/Mushroom Gravy.md",
     "Inbox/Cauliflower.md",
     "Inbox/Penne Vodka.md",
     "Inbox/Sweet and Sour Sauce.md",
     "Potions and Brews/Inventory/Test Food.md",
     "Potions and Brews/Inventory/Black Beans.md",
-    "Potions and Brews/Recipes/Sofrito.md",
-    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
     "Potions and Brews/Shopping List.md",
     "Potions and Brews/Recipes/Sofrito 2.md",
-    "Potions and Brews/Recipes/Pasteles.md",
     "Potions and Brews/Recipes/Pasteles 2.md",
     "Potions and Brews/Recipes/Carne Guisada 2.md",
     "Potions and Brews/Inventory/Inventory.base",

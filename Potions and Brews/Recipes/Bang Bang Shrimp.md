@@ -1,12 +1,12 @@
 ---
 type: recipe
 category: Main Ingredient
-rcp_cuisine: Asian
-rcp_diet:
 status: Not Tested
+rcp_cuisine: Asian
 rcp_cook_time:
-rcp_difficulty:
-added: 2026-12-26 13:12
+rcp_difficulty: Easy
+rcp_tags:
+rcp_related:
 ---
 
 ## Ingredients
@@ -19,7 +19,7 @@ added: 2026-12-26 13:12
 - Sweet chili sauce
 - Mayo
 - Sriracha sauce
-- 
+
 
 ## Instructions
 
@@ -38,4 +38,4 @@ added: 2026-12-26 13:12
 
 ## Notes
 
-Added 2026-12-26 13:12
+Added: 12/26/26

@@ -1,12 +1,12 @@
 ---
 type: recipe
-category:
-rcp_cuisine:
-rcp_diet:
-status:
+category: Main Ingredient
+status: Complete
 rcp_cook_time:
+rcp_cuisine:
 rcp_difficulty:
-added: 2026-12-14 19:11
+rcp_tags:
+rcp_related:
 ---
 
 ## Ingredients
@@ -18,23 +18,25 @@ added: 2026-12-14 19:11
 - 2-4tbsp flour
 - Veggie stock
 - Bouillon cubes 
-- 1 can Coconut milk ˜
+- 1 can Coconut milk 
 
 ## Instructions
 
 1. 
 
-## Sources
+
+## Notes
+
+### Sources
 
 1. 
-## Development Notes
-
+### Development Notes
 #### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added 2026-12-14 19:11
+Added: 12/14/26

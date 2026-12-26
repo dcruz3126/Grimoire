@@ -1,11 +1,11 @@
 ---
 type: recipe
 category:
-status:
-rcp_cuisine:
+status: Not Tested
 rcp_cook_time:
+rcp_cuisine:
 rcp_difficulty:
-rcp_diet:
+rcp_tags:
 rcp_related:
 ---
 
@@ -17,17 +17,19 @@ rcp_related:
 
 1. 
 
-## Sources
+
+## Notes
+
+### Sources
 
 1. 
-## Development Notes
-
+### Development Notes
 #### Version 1 
 
 **Changes:**
 
 **Result:**
 
-## Notes
+### General Notes
 
-Added {{date}} {{time}}
+Added: {{date}}
