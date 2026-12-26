@@ -2,5 +2,7 @@
   "onednd-character-sheet",
   "css-editor",
   "table-editor-obsidian",
-  "obsidian-git"
+  "obsidian-git",
+  "smart-connections",
+  "autolink"
 ]

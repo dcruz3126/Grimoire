@@ -4,21 +4,41 @@
     "type": "split",
     "children": [
       {
-        "id": "d9de5e249eabce41",
+        "id": "a65f1bbdbf3ee65a",
         "type": "tabs",
         "children": [
           {
-            "id": "be2ad2343a513e11",
+            "id": "c78ea51ddf75b04f",
             "type": "leaf",
             "state": {
-              "type": "diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace-mobile.json",
-                "bFile": ".obsidian/workspace-mobile.json",
-                "aRef": ""
+                "file": "Potions and Brews/12-26 Meal Plan.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "git-pull-request",
-              "title": "Diff: workspace-mobile.json"
+              "icon": "lucide-file",
+              "title": "12-26 Meal Plan"
+            }
+          },
+          {
+            "id": "519994d1d23d26f0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Potions and Brews/Recipes/Masa de Pasteles.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Masa de Pasteles"
             }
           }
         ]
@@ -51,12 +71,12 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "",
+            "query": "[\"ingredients\"]",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
             "extraContext": false,
-            "sortOrder": "alphabetical"
+            "sortOrder": "byModifiedTimeReverse"
           },
           "icon": "lucide-search",
           "title": "Search"
@@ -96,7 +116,7 @@
         "state": {
           "type": "all-properties",
           "state": {
-            "sortOrder": "frequency",
+            "sortOrder": "alphabetical",
             "showSearch": false,
             "searchQuery": ""
           },
@@ -105,7 +125,8 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 0,
+    "pinned": true
   },
   "right": {
     "id": "55c5fda1fe213a53",
@@ -188,6 +209,18 @@
           "icon": "spreadsheet",
           "title": "Advanced Tables"
         }
+      },
+      {
+        "id": "912c670c9c77ec94",
+        "type": "leaf",
+        "state": {
+          "type": "file-properties",
+          "state": {
+            "file": "Potions and Brews/Recipes/Crunchy Tofu.md"
+          },
+          "icon": "lucide-info",
+          "title": "File properties"
+        }
       }
     ],
     "currentTab": 4
@@ -207,44 +240,43 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "be2ad2343a513e11",
+  "active": "c78ea51ddf75b04f",
   "lastOpenFiles": [
-    "Inbox/Cauliflower.md",
-    "Potions and Brews/Inventory/Inventory.md",
-    "Potions and Brews/Shopping List.md",
-    "Potions and Brews/Meal Plan Kanban Notes.md",
-    "Potions and Brews/Recipes/Mushroom Gravy.md",
-    "Potions and Brews/Inventory/Salmon.md",
-    "Potions and Brews/Inventory/Red Kidney Beans.md",
-    "Potions and Brews/Inventory/Pimiento Morron.md",
-    "Potions and Brews/Inventory/Mixed Vegetables.md",
-    "Potions and Brews/Inventory/Inventory.base",
-    "Potions and Brews/Inventory/Green Beans.md",
-    "Potions and Brews/Inventory/Butter Beans.md",
-    "Templates/Inventory Item.md",
+    "Templates/Recipe Template.md",
+    "Potions and Brews/Meal Plans",
+    "Potions and Brews/Recipes/Masa de Pasteles.md",
     "Potions and Brews/Recipes/Crunchy Tofu.md",
+    "Potions and Brews/Recipes/Carne Guisada.md",
+    "Templates/Recipe Template (old).md",
+    "Potions and Brews/Recipes/Bang Bang Shrimp.md",
+    "Potions and Brews/12-26 Meal Plan.md",
+    "Potions and Brews/Meal Plan Kanban Notes.md",
+    "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
+    "Potions and Brews/Recipes/Mushroom Gravy.md",
+    "Inbox/Cauliflower.md",
+    "Inbox/Penne Vodka.md",
+    "Inbox/Sweet and Sour Sauce.md",
+    "Potions and Brews/Inventory/Test Food.md",
+    "Potions and Brews/Inventory/Black Beans.md",
+    "Potions and Brews/Recipes/Sofrito.md",
+    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
+    "Potions and Brews/Shopping List.md",
+    "Potions and Brews/Recipes/Sofrito 2.md",
+    "Potions and Brews/Recipes/Pasteles.md",
+    "Potions and Brews/Recipes/Pasteles 2.md",
+    "Potions and Brews/Recipes/Carne Guisada 2.md",
+    "Potions and Brews/Inventory/Inventory.base",
+    "Potions and Brews/Inventory/Corn.md",
     "Potions and Brews/Inventory/Sweet Peas.md",
     "Potions and Brews/Inventory/Small White Beans.md",
-    "Potions and Brews/Inventory/Small Red Beans.md",
-    "Potions and Brews/Inventory/Pinto Beans.md",
-    "Potions and Brews/Inventory/Pink Beans.md",
-    "Potions and Brews/Inventory/Gandules.md",
-    "Potions and Brews/Inventory/Corn.md",
-    "Potions and Brews/Inventory/Chickpeas.md",
-    "Potions and Brews/Inventory/Black Beans.md",
-    "Inbox/Sweet and Sour Sauce.md",
-    "Inbox/Penne Vodka.md",
     "Potions and Brews/Inventory",
-    "Inbox/Basic character sheet.md",
-    "Inbox",
-    "Potions and Brews/Recipes/Sofrito 2.md",
     "Attachments/Pasted image 20261208140643.png",
+    "Inbox",
     "To Do.base",
     "Areas Of Life",
     "Business/Amazon KDP",
     "Business",
     "Potions and Brews",
-    "Archive",
-    "Grimoire.git/HEAD"
+    "Archive"
   ]
 }

@@ -1,4 +1,21 @@
+ ### 2 weeks left 
+ [[Brothy Potato and Cabbage Soup]]
+ Empanadas- meat, pizza, shrimp
+ Rellenos
+Rice a few ways
+- rice and lentils - [One Pot lentil and rice recipe](https://youtu.be/1dWqQirbsK4?is=6wsq3qawwqNc5jy6)
+- yellow rice and vegetables
+Lentil stew
+Fried cauliflower or cauliflower pasta
+[[Bang Bang Shrimp]]
 
+
+Falafel
+Chilli
+
+### Fish
+Pasta salad
+Mac n cheese w/ tuna?
 ### Things to look up 
 butter beans 
 pasta bean recipes

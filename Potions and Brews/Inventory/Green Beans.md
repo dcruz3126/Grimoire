@@ -6,7 +6,7 @@ unit: can
 minimum: 1
 status: in stock
 notes: 1 cut
-related_recipe:
+rcp_related:
 ---
 
 

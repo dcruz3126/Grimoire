@@ -1,17 +1,12 @@
 ---
 type: recipe
 category:
-cuisine:
-diet:
+rcp_cuisine:
+rcp_diet:
 status:
-rating:
-servings:
-prep_time:
-cook_time:
-difficulty:
-ingredients:
-  - 
-added: "10/11/26 02:20"
+rcp_cook_time:
+rcp_difficulty:
+added: 10/11/26 02:20
 ---
 ###### Status
 ```meta-bind

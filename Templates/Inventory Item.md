@@ -6,7 +6,7 @@ unit:
 minimum:
 status:
 notes:
-related_recipe:
+rcp_related:
 ---
 
 

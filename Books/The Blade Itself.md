@@ -12,7 +12,6 @@ created: 2026-11-13
 status: todo
 years:
 genre:
-rating:
 platforms:
 ---
 # The Blade Itself

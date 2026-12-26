@@ -6,7 +6,7 @@ unit: bag
 minimum: 1
 status:
 notes:
-related_recipe:
+rcp_related:
 ---
 
 

@@ -6,7 +6,7 @@ unit: can
 minimum: 1
 status: in stock
 notes: 1 is great value, others are moro
-related_recipe:
+rcp_related:
   - "[[Pasteles]]"
 ---
 

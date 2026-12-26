@@ -1,16 +1,11 @@
 ---
 type: recipe
 category: Main Ingredient
-cuisine: Asian
-diet:
+rcp_cuisine: Asian
+rcp_diet:
 status: Not Tested
-rating:
-servings:
-prep_time:
-cook_time:
-difficulty: Easy
-ingredients:
-  - 
+rcp_cook_time:
+rcp_difficulty: Easy
 added: 2026-12-14 19:28
 ---
 

@@ -1,16 +1,11 @@
 ---
 type: recipe
 category: Ingredient
-cuisine: Puerto Rican
-diet:
+rcp_cuisine: Puerto Rican
+rcp_diet:
 status: Complete
-rating:
-servings:
-prep_time:
-cook_time:
-difficulty: Easy
-ingredients:
-  - 
+rcp_cook_time:
+rcp_difficulty: Easy
 added: 01/37/26 05:37
 ---
 ## Ingredients

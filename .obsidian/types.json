@@ -5,7 +5,8 @@
     "tags": "tags",
     "quantity": "number",
     "minimum": "number",
-    "related_recipe": "multitext",
-    "added": "datetime"
+    "added": "datetime",
+    "rcp_cook_time": "number",
+    "rcp_related": "multitext"
   }
 }

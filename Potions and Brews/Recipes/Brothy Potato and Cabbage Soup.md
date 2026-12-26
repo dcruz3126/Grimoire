@@ -1,16 +1,11 @@
 ---
 type: recipe
 category: Main Dish
-cuisine:
-diet: Easy
+rcp_cuisine:
+rcp_diet: Easy
 status: Testing
-rating:
-servings: 6
-prep_time: "10"
-cook_time: "45"
-difficulty:
-ingredients:
-  - 
+rcp_cook_time: "10"
+rcp_difficulty:
 added: 10/11/26 02:01
 ---
 

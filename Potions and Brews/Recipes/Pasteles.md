@@ -1,16 +1,11 @@
 ---
 type: recipe
 category: Main Dish
-cuisine: Puerto Rican
-diet: Medium
+rcp_cuisine: Puerto Rican
+rcp_diet: Medium
 status: Testing
-rating:
-servings:
-prep_time:
-cook_time:
-difficulty:
-ingredients:
-  - 
+rcp_cook_time:
+rcp_difficulty:
 added: 09/01/26 06:17
 ---
 

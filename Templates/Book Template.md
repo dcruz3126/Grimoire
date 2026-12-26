@@ -1,7 +1,6 @@
 ---
 years:
 genre:
-rating:
 platforms:
 status: todo
 ---
