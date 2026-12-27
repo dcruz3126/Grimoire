@@ -7,15 +7,17 @@ rcp_cuisine: Asian
 rcp_difficulty: Easy
 rcp_tags:
 rcp_related:
+rcp_plan: false
 ---
 
 ## Ingredients
 
-- 2 tbsp Soy Sauce
+- [[Tofu]]
+- 2 tbsp [[Soy Sauce]]
 - 2 Tbsp oil
 - 1 tbsp water 
 - 1 tsp vinegar
-- 2 tbsp nutritional yeast
+- 2 tbsp [[Nutritional Yeast]]
 - 1/2 tsp garlic powder
 - 1/2 tsp onion powder
 - 1/2 tsp smoked paprika
@@ -42,5 +44,8 @@ rcp_related:
 **Result:**
 
 ### General Notes
+
+I didnt care for this pan fried version, add corn starch and fry. 
+This version was better the next day, i heated up by deep frying
 
 Added: 12/14/26

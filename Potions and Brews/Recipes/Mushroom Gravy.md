@@ -7,18 +7,19 @@ rcp_cuisine:
 rcp_difficulty:
 rcp_tags:
 rcp_related:
+rcp_plan: true
 ---
 
 ## Ingredients
 
 - Oil
-- 2 C Mushrooms (approx 32 oz)
+- 2 C [[Mushrooms]] (approx 32 oz)
 - 1 large onion diced
 - Minced Garlic
 - 2-4tbsp flour
 - Veggie stock
 - Bouillon cubes 
-- 1 can Coconut milk 
+- 1 can [[Coconut milk]]
 
 ## Instructions
 

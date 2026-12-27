@@ -9,6 +9,8 @@ rcp_tags:
 rcp_related:
   - "[[Carne Guisada]]"
   - "[[Masa de Pasteles]]"
+rcp_plan: false
+rcp_skip_ing: true
 ---
 
 ## Ingredients

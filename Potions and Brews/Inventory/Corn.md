@@ -1,10 +1,11 @@
 ---
+type: inventory
 category: vegetables
 location: hall cabinet
-quantity: 2
+qty: 2
 unit: can
-minimum: 1
-status: in stock
+min: 1
+in_stock: true
 notes:
 rcp_related:
 ---

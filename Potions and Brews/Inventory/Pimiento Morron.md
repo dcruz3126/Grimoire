@@ -1,10 +1,11 @@
 ---
+type: inventory
 category: vegetables
 location: hall cabinet
-quantity: 3
+qty: 3
 unit: can
-minimum: 1
-status: in stock
+min: 1
+in_stock: true
 notes: 1 is great value, others are moro
 rcp_related:
   - "[[Pasteles]]"

@@ -1,10 +1,11 @@
 ---
+type: inventory
 category:
+in_stock: true
 location:
-quantity:
+qty:
 unit:
-minimum:
-status:
+min: 1
 notes:
 rcp_related:
 ---

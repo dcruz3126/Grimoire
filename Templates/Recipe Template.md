@@ -1,12 +1,10 @@
 ---
 type: recipe
 category:
-status: Not Tested
-rcp_cook_time:
-rcp_cuisine:
-rcp_difficulty:
+rcp_status: Not Tested
 rcp_tags:
 rcp_related:
+rcp_plan: false
 ---
 
 ## Ingredients

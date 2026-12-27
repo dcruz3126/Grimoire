@@ -8,6 +8,8 @@ rcp_cook_time:
 rcp_difficulty: Easy
 added: 01/37/26 05:37
 rcp_related:
+rcp_plan: false
+rcp_skip_ing: true
 ---
 ## Ingredients
 

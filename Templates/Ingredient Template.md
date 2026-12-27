@@ -1,6 +1,7 @@
 ---
+type: inventory
 category:
-in_stock:
+in_stock: "true"
 typical_package_size:
 price:
 where_to_buy:

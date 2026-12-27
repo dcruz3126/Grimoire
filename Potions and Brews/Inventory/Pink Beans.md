@@ -1,10 +1,11 @@
 ---
+type: inventory
 category: beans
 location: hall cabinet
-quantity: 6
+qty: 6
 unit: can
-minimum: 2
-status: in stock
+min: 2
+in_stock: true
 notes:
 rcp_related:
 ---

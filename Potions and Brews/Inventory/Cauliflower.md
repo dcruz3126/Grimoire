@@ -1,12 +1,14 @@
 ---
 category: vegetables
 location: freezer
-quantity: 1
+qty: 1
 unit: bag
-minimum: 1
+min: 1
 status:
 notes:
 rcp_related:
+type: inventory
+in_stock: true
 ---
 
 

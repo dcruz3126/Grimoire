@@ -10,10 +10,11 @@ rcp_tags:
 rcp_related:
   - "[[Pasteles]]"
   - "[[Masa de Pasteles]]"
+rcp_plan: true
 ---
 ## Ingredients
 
-- 3lbs Pernil
+- 3lbs [[Pernil]]
 - 3/4 tbsp
 - 2 tbsp Sazon
 - 1 tbsp minced garlic

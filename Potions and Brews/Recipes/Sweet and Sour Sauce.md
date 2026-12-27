@@ -1,9 +1,10 @@
 ---
 type: recipe
-category:
+category: Ingredient
 rcp_cuisine:
 rcp_tags:
-status:
+  - Asian
+status: Testing
 rcp_cook_time:
 rcp_difficulty:
 added: 2026-12-14 19:35

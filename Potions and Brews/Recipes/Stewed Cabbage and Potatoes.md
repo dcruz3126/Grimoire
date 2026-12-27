@@ -7,6 +7,7 @@ rcp_cuisine:
 rcp_difficulty: Easy
 rcp_tags:
 rcp_related:
+rcp_plan: false
 ---
 
 Stovetop · One pot · About 40–50 minutes · 4–6 servings
@@ -16,8 +17,8 @@ Stovetop · One pot · About 40–50 minutes · 4–6 servings
 - 1 tbsp oil
 - 1 medium onion, diced
 - 3 cloves garlic, minced
-- 1½ lb potatoes, peeled or unpeeled, cut into 1-inch chunks
-- ⅓ large head cabbage, chopped into bite-sized pieces
+- 1½ lb [[Potatoes]], peeled or unpeeled, cut into 1-inch chunks
+- ⅓ large head [[Cabbage]], chopped into bite-sized pieces
 - 2 cups vegetable broth or water with bouillon
 - ½ tsp dried thyme
 - ½ tsp black pepper, or to taste

@@ -1,10 +1,11 @@
 ---
+type: inventory
 category: fish
 location: main cabinet
-quantity: 5
+qty: 5
 unit: can
-minimum: 1
-status: in stock
+min: 1
+in_stock: true
 notes:
 rcp_related:
 ---

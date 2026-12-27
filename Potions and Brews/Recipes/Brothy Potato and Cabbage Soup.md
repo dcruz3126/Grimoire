@@ -7,6 +7,7 @@ rcp_cuisine:
 rcp_difficulty: Easy
 rcp_tags:
 rcp_related:
+rcp_plan: true
 ---
 
 ![Hodekål](https://images.openai.com/static-rsc-4/bRSy37WqV2A_HzayaW2hRez3LW2IX8sNawEtF73pPOHPu6DUG-BV1K1F1M1ykSaDZwO1amQlQrZmr6uajMkWnqU9hfOaoYINGEon1vhKnuLg5aj-uY064Z5Abm1JHvU5XBsv7Q1xHE5wRLZDORqzu-zHhGSOtYtnX4RYNMZeNxw?purpose=inline)
@@ -22,11 +23,13 @@ rcp_related:
 - ½ tsp dried thyme
 - Bouillon to make 8 cups of broth, following the package directions
 - ¼ tsp black pepper, or to taste
+- 1 tsp sazon completa
+- 1/4 tsp cayenne pepper or crushed red peppers 
 - 1 bay leaf
-- 2 lb potatoes, cut into 1-inch cubes
-- 2 medium carrots, sliced
-- ¼ large head of cabbage, thinly sliced (about 3–4 cups)
-- (Optional) 1 can of any white bean
+- 2 lb [[Potatoes]], cut into 1-inch cubes
+- 2 medium [[Carrots]], sliced
+- ¼ large head of [[Cabbage]], thinly sliced (about 3–4 cups)
+- (Optional) 1 can of any white bean  
 - Salt to taste, added at the end
 
 ## Instructions
@@ -35,7 +38,7 @@ rcp_related:
 2. Heat 1 tablespoon of oil in a large soup pot over medium heat. Add the onion and cook for 3–4 minutes until softened. Stir in the sofrito and cook for another 2 minutes. Add the garlic and thyme and cook for 30 seconds.
 3. Add the 8 cups of water and the appropriate amount of bouillon. Stir well, then add the bay leaf and black pepper. Taste the broth before adding any salt, since bouillon can already be salty.
 4. Add the potatoes and carrots. Bring the soup to a boil, then reduce the heat and simmer gently for 10–12 minutes.
-5. Stir in the cabbage and continue simmering for 12–18 minutes, until the potatoes and carrots are fork-tender but still hold their shape.
+5. Stir in the cabbage (and beans) and continue simmering for 12–18 minutes, until the potatoes and carrots are fork-tender but still hold their shape. Add cayenne pepper or crushed red pepper flakes in the last 5 minutes. 
 6. Remove the bay leaf. Taste the broth and add salt if needed. If the broth has reduced too much, add a little hot water and adjust the seasoning.
 
 ## Notes
@@ -49,6 +52,7 @@ rcp_related:
 
 **Changes:**
 I added half a can of beans to leftovers. Worth trying with recipe
+3 maggie cubes, 2 big spoons of veggie boullion
 **Result:**
 
 ### General Notes

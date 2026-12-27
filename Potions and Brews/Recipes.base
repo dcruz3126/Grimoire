@@ -1,0 +1,184 @@
+formulas:
+  Missing?: |-
+    file.links.filter(value.asFile().properties.type == "inventory"
+        && value.asFile().properties.in_stock != true)
+  Needs Setup: |
+    file.links
+      .filter(value.asFile().properties.type == "inventory")
+      .length > 0
+  Linked Ingredients: file.links.filter(value.asFile().properties.type == "inventory")
+  Related Recipes: file.links.filter(value.asFile().properties.type == "recipe")
+  Untitled: |-
+    if(
+      formula.Planned_Recipes && in_stock != true,
+      "Meal Plan",
+      if(
+        min != null && if(qty == null, 0, qty) < min,
+        "Low Stock",
+        "No"
+      )
+    )
+  Planned_Recipes: |-
+    file.backlinks.filter(
+      value.asFile().properties.type == "recipe"
+      && value.asFile().properties.rcp_plan == true
+    )
+  QC Issues: |-
+    [
+      if(
+        type == "recipe"
+        && rcp_skip_ing == false
+        && file.links.filter(
+          value.asFile().properties.type == "inventory"
+        ).length == 0,
+        "Missing Ingredient Links",
+        ""
+      ),
+      if(
+        type == "inventory" && category == null,
+        "Missing Category",
+        ""
+      ),
+      if(
+        type == "inventory" && location == null,
+        "Missing Location",
+        ""
+      )
+    ].filter(value != "").join(", ")
+properties:
+  formula.Needs Setup:
+    displayName: Ingredient Links
+  formula.Missing?:
+    displayName: Missing Ingredients
+  formula.Untitled:
+    displayName: To Buy
+views:
+  - type: table
+    name: All Recipes
+    filters:
+      and:
+        - file.inFolder("Potions and Brews/Recipes")
+    order:
+      - file.name
+      - category
+      - status
+      - rcp_TAGS
+    columnSize:
+      file.name: 243
+      note.category: 121
+  - type: table
+    name: Update Inventory
+    filters:
+      and:
+        - type == "inventory"
+        - file.inFolder("Potions and Brews/Inventory")
+    groupBy:
+      property: location
+      direction: ASC
+    order:
+      - file.name
+      - in_stock
+      - qty
+      - unit
+      - min
+      - notes
+  - type: table
+    name: Ready to Make
+    filters:
+      and:
+        - file.inFolder("Potions and Brews/Recipes")
+        - formula["Needs Setup"] == true
+        - formula["Missing?"].isEmpty()
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - file.name
+      - category
+      - status
+      - rcp_TAGS
+      - formula.Linked Ingredients
+      - formula.Related Recipes
+    columnSize:
+      formula.Missing?: 150
+  - type: table
+    name: Planning
+    filters:
+      and:
+        - file.inFolder("Potions and Brews/Recipes")
+        - formula["Needs Setup"] == true
+    groupBy:
+      property: rcp_plan
+      direction: ASC
+    order:
+      - file.name
+      - rcp_plan
+      - category
+      - status
+      - rcp_TAGS
+      - formula.Missing?
+    columnSize:
+      formula.Missing?: 277
+  - type: cards
+    name: Meal Plan
+    filters:
+      and:
+        - file.inFolder("Potions and Brews/Recipes")
+        - rcp_plan == true
+    order:
+      - file.name
+      - status
+      - formula.Missing?
+    columnSize:
+      formula.Missing?: 150
+    cardSize: 230
+  - type: table
+    name: Needs Fixing
+    filters:
+      and:
+        - file.inFolder("Potions and Brews/Recipes")
+        - formula["Needs Setup"] == false
+        - rcp_skip_ing == false
+    order:
+      - file.name
+      - category
+      - status
+      - rcp_TAGS
+      - formula.Missing?
+      - formula.Needs Setup
+    columnSize:
+      formula.Missing?: 150
+  - type: table
+    name: Shopping List
+    filters:
+      and:
+        - type == "inventory"
+        - file.inFolder("Potions and Brews/Inventory")
+        - formula.Untitled != "No"
+    groupBy:
+      property: formula.Untitled
+      direction: ASC
+    order:
+      - file.name
+      - min
+      - qty
+      - formula.Planned_Recipes
+    sort:
+      - property: location
+        direction: DESC
+  - type: table
+    name: Fixing Recipes and Ing
+    filters:
+      and:
+        - '!formula["QC Issues"].isEmpty()'
+        - file.inFolder("Potions and Brews")
+    groupBy:
+      property: formula.QC Issues
+      direction: ASC
+    order:
+      - file.name
+      - category
+      - location
+      - formula.QC Issues
+    columnSize:
+      formula.Missing?: 150

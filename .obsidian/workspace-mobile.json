@@ -4,16 +4,29 @@
     "type": "split",
     "children": [
       {
-        "id": "a65f1bbdbf3ee65a",
+        "id": "ef6786c4ced339f5",
         "type": "tabs",
         "children": [
           {
-            "id": "c78ea51ddf75b04f",
+            "id": "b2172e9003d8604c",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Potions and Brews/Recipes.base",
+                "viewName": "Shopping List"
+              },
+              "icon": "lucide-table",
+              "title": "Recipes"
+            }
+          },
+          {
+            "id": "55708b997dc9a05d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
+                "file": "Potions and Brews/Meal Plan Kanban Notes.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,11 +34,35 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Stewed Cabbage and Potatoes"
+              "title": "Meal Plan Kanban Notes"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "c3fee64cb4be9e2c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c95c3eb84650b195",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Potions and Brews/Inventory/Coconut milk.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Coconut milk"
             }
           },
           {
-            "id": "519994d1d23d26f0",
+            "id": "6e4be2d73ae716e0",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -40,8 +77,22 @@
               "icon": "lucide-file",
               "title": "Recipe Template"
             }
+          },
+          {
+            "id": "5abeb744a017f27b",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "Potions and Brews/Recipes.base",
+                "viewName": "Fixing Recipes and Ing"
+              },
+              "icon": "lucide-table",
+              "title": "Recipes"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -125,8 +176,7 @@
         }
       }
     ],
-    "currentTab": 0,
-    "pinned": true
+    "currentTab": 4
   },
   "right": {
     "id": "55c5fda1fe213a53",
@@ -171,7 +221,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
+            "file": "Potions and Brews/Meal Plan Kanban Notes.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -237,38 +287,40 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "css-editor:Open CSS editor quick switcher": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "recipe-view:Toggle recipe view": false
     }
   },
-  "active": "c78ea51ddf75b04f",
+  "active": "55708b997dc9a05d",
   "lastOpenFiles": [
-    "Potions and Brews/Recipes/Sofrito.md",
-    "Potions and Brews/Recipes/Pasteles.md",
-    "Potions and Brews/Recipes/Mushroom Gravy.md",
-    "Potions and Brews/Recipes/Masa de Pasteles.md",
-    "Potions and Brews/Recipes/Crunchy Tofu.md",
-    "Templates/Recipe Template.md",
-    "Potions and Brews/Recipes/Carne Guisada.md",
-    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
+    "Potions and Brews/Recipes.base",
     "Potions and Brews/Recipes/Bang Bang Shrimp.md",
-    "Potions and Brews/Meal Plans/Meal Plan Kanban Notes.md",
-    "Potions and Brews/Meal Plans/12-26 Meal Plan.md",
-    "Potions and Brews/Meal Plans",
-    "Templates/Recipe Template (old).md",
-    "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
-    "Inbox/Cauliflower.md",
-    "Inbox/Penne Vodka.md",
-    "Inbox/Sweet and Sour Sauce.md",
-    "Potions and Brews/Inventory/Test Food.md",
     "Potions and Brews/Inventory/Black Beans.md",
-    "Potions and Brews/Shopping List.md",
-    "Potions and Brews/Recipes/Sofrito 2.md",
-    "Potions and Brews/Recipes/Pasteles 2.md",
-    "Potions and Brews/Recipes/Carne Guisada 2.md",
+    "Templates/Inventory Item.md",
+    "Potions and Brews/Meal Plans/12-26 Meal Plan.md",
+    "Potions and Brews/Inventory/Coconut milk.md",
+    "Potions and Brews/Meal Plan Kanban Notes.md",
+    "Templates/Recipe Template.md",
+    "Inbox/Untitled.md",
+    "Potions and Brews/Recipes/Crunchy Tofu.md",
+    "Plan - busting out books.md",
+    "Potions and Brews/Meal Plans/Things to add to recipes-ingredients.md",
+    "Potions and Brews/Inventory/Inventory.md",
     "Potions and Brews/Inventory/Inventory.base",
-    "Potions and Brews/Inventory/Corn.md",
-    "Potions and Brews/Inventory/Sweet Peas.md",
-    "Potions and Brews/Inventory/Small White Beans.md",
+    "Potions and Brews/Inventory/Pernil.md",
+    "Potions and Brews/Recipes/Stewed Cabbage and Potatoes.md",
+    "Potions and Brews/Recipes/Penne Vodka.md",
+    "Potions and Brews/Recipes/Sofrito.md",
+    "Potions and Brews/Recipes/Mushroom Gravy.md",
+    "Potions and Brews/Inventory/Mushrooms.md",
+    "Potions and Brews/Inventory/Pinto Beans.md",
+    "Potions and Brews/Recipes/Sweet and Sour Sauce.md",
+    "Potions and Brews/Inventory/Cauliflower.md",
+    "Potions and Brews/Recipes/Pasteles.md",
+    "Potions and Brews/Recipes/Masa de Pasteles.md",
+    "Potions and Brews/Inventory/Crushed Tomatoes.md",
+    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
+    "Potions and Brews/Meal Plans",
     "Potions and Brews/Inventory",
     "Attachments/Pasted image 20261208140643.png",
     "Inbox",
@@ -276,7 +328,6 @@
     "Areas Of Life",
     "Business/Amazon KDP",
     "Business",
-    "Potions and Brews",
-    "Archive"
+    "Potions and Brews"
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "mode": "suggestions",
+  "minWordLength": 3,
+  "caseSensitive": false,
+  "includeAliases": true,
+  "customFolders": [],
+  "debounceMs": 300,
+  "maxSuggestions": 10,
+  "maxLinksPerNote": 1,
+  "maxLinksScope": "note",
+  "customAllowEnterAccept": false,
+  "customAutoInsertSingleMatch": true
+}
