@@ -6,6 +6,7 @@
       {
         "id": "ef6786c4ced339f5",
         "type": "tabs",
+        "dimension": 37.26207906295754,
         "children": [
           {
             "id": "b2172e9003d8604c",
@@ -26,7 +27,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Potions and Brews/Meal Plan Kanban Notes.md",
+                "file": "Potions and Brews/Shopping List.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -34,15 +35,33 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Meal Plan Kanban Notes"
+              "title": "Shopping List"
+            }
+          },
+          {
+            "id": "6256cc1bb9ebbb51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Potions and Brews/Info and Instructions.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Info and Instructions"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "c3fee64cb4be9e2c",
         "type": "tabs",
+        "dimension": 62.73792093704246,
         "children": [
           {
             "id": "c95c3eb84650b195",
@@ -85,7 +104,7 @@
               "type": "bases",
               "state": {
                 "file": "Potions and Brews/Recipes.base",
-                "viewName": "Fixing Recipes and Ing"
+                "viewName": "Quality Control"
               },
               "icon": "lucide-table",
               "title": "Recipes"
@@ -176,7 +195,7 @@
         }
       }
     ],
-    "currentTab": 4
+    "currentTab": 0
   },
   "right": {
     "id": "55c5fda1fe213a53",
@@ -221,7 +240,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Potions and Brews/Meal Plan Kanban Notes.md",
+            "file": "Potions and Brews/Recipes.base",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -291,18 +310,19 @@
       "recipe-view:Toggle recipe view": false
     }
   },
-  "active": "55708b997dc9a05d",
+  "active": "5abeb744a017f27b",
   "lastOpenFiles": [
+    "Potions and Brews/Info and Instructions.md",
     "Potions and Brews/Recipes.base",
-    "Potions and Brews/Recipes/Bang Bang Shrimp.md",
+    "Templates/Shopping List Template.md",
+    "Potions and Brews/Shopping List.md",
     "Potions and Brews/Inventory/Black Beans.md",
+    "Potions and Brews/Recipes/Crunchy Tofu.md",
+    "Potions and Brews/Recipes/Bang Bang Shrimp.md",
     "Templates/Inventory Item.md",
     "Potions and Brews/Meal Plans/12-26 Meal Plan.md",
     "Potions and Brews/Inventory/Coconut milk.md",
-    "Potions and Brews/Meal Plan Kanban Notes.md",
     "Templates/Recipe Template.md",
-    "Inbox/Untitled.md",
-    "Potions and Brews/Recipes/Crunchy Tofu.md",
     "Plan - busting out books.md",
     "Potions and Brews/Meal Plans/Things to add to recipes-ingredients.md",
     "Potions and Brews/Inventory/Inventory.md",
@@ -319,7 +339,6 @@
     "Potions and Brews/Recipes/Pasteles.md",
     "Potions and Brews/Recipes/Masa de Pasteles.md",
     "Potions and Brews/Inventory/Crushed Tomatoes.md",
-    "Potions and Brews/Recipes/Brothy Potato and Cabbage Soup.md",
     "Potions and Brews/Meal Plans",
     "Potions and Brews/Inventory",
     "Attachments/Pasted image 20261208140643.png",

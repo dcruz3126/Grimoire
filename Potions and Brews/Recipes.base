@@ -133,22 +133,6 @@ views:
       formula.Missing?: 150
     cardSize: 230
   - type: table
-    name: Needs Fixing
-    filters:
-      and:
-        - file.inFolder("Potions and Brews/Recipes")
-        - formula["Needs Setup"] == false
-        - rcp_skip_ing == false
-    order:
-      - file.name
-      - category
-      - status
-      - rcp_TAGS
-      - formula.Missing?
-      - formula.Needs Setup
-    columnSize:
-      formula.Missing?: 150
-  - type: table
     name: Shopping List
     filters:
       and:
@@ -167,7 +151,7 @@ views:
       - property: location
         direction: DESC
   - type: table
-    name: Fixing Recipes and Ing
+    name: Quality Control
     filters:
       and:
         - '!formula["QC Issues"].isEmpty()'
@@ -181,4 +165,6 @@ views:
       - location
       - formula.QC Issues
     columnSize:
-      formula.Missing?: 150
+      file.name: 202
+      note.category: 117
+      note.location: 119
