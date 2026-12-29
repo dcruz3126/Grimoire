@@ -44,45 +44,46 @@
 
 .markdown-rendered h1,
 .cm-header-1 {
-    color: var(--purple-darkest) !important;
+    color: var(--background-h1) !important;
     font-size: var(--h1-size);
     font-weight: 750;
 }
 
 .markdown-rendered h2,
 .cm-header-2 {
-    color: var(--pink-dark) !important;
+    color: var(--background-h2) !important;
     font-size: var(--h2-size);
     font-weight: 700;
 }
 
 .markdown-rendered h3,
 .cm-header-3 {
-    color: var(--purple-dark) !important;
+    color: var(--background-h3) !important;
     font-size: var(--h3-size);
     font-weight: 700;
 }
 
 .markdown-rendered h4,
 .cm-header-4 {
-    color: var(--pink-medium) !important;
+    color: var(--background-h4) !important;
     font-size: var(--h4-size);
     font-weight: 650;
 }
 
 .markdown-rendered h5,
 .cm-header-5 {
-    color: var(--purple-light) !important;
+    color: var(--background-h5) !important;
     font-size: var(--h5-size);
     font-weight: 650;
 }
 
 .markdown-rendered h6,
 .cm-header-6 {
-    color: var(--pink-light) !important;
+    color: var(--background-h6) !important;
     font-size: var(--h6-size);
     font-weight: 650;
 }
+
 
 /* ==========================================
    04 — HEADING SPACING

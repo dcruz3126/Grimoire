@@ -14,11 +14,11 @@
 
 .callout-title {
     font-weight: 700;
-    color: var(--pink-light);
+    color: var(--theme-primary-light);
 }
 
 .callout-icon {
-    color: var(--purple-light);
+    color: var(--theme-secondary-light);
 }
 
 .callout-content {
@@ -43,6 +43,7 @@
 .callout[data-callout="question"] {
     --callout-color: 173, 114, 181;
 }
+
 
 /* ==========================================
    02 — TABLES
@@ -119,12 +120,12 @@
 }
 
 .markdown-rendered a.external-link {
-    color: var(--purple-light);
+    color: var(--theme-secondary-light);
     text-decoration-color: var(--background-modifier-border);
 }
 
 .markdown-rendered a.external-link:hover {
-    color: var(--pink-medium);
+    color: var(--theme-primary-medium);
 }
 
 /* ==========================================
@@ -133,7 +134,7 @@
 
 .markdown-rendered blockquote {
     background: var(--background-secondary);
-    border-left: 3px solid var(--purple-medium);
+    border-left: 3px solid var(--theme-secondary-medium);
     border-radius: 0 7px 7px 0;
     padding: 10px 15px;
     color: var(--text-muted);
@@ -145,7 +146,7 @@
 
 .tag {
     background: var(--background-secondary-alt);
-    color: var(--pink-light);
+    color: var(--theme-primary-light);
     border: 1px solid var(--background-modifier-border);
     border-radius: 20px;
     padding: 2px 9px;
@@ -155,7 +156,7 @@
 
 .tag:hover {
     background: var(--background-modifier-hover);
-    color: var(--pink-medium);
+    color: var(--theme-primary-medium);
 }
 
 /* ==========================================
@@ -163,11 +164,11 @@
    ========================================== */
 
 .markdown-rendered ul > li::marker {
-    color: var(--pink-medium);
+    color: var(--theme-primary-medium);
 }
 
 .markdown-rendered ol > li::marker {
-    color: var(--purple-light);
+    color: var(--theme-secondary-light);
     font-weight: 700;
 }
 
@@ -176,10 +177,10 @@
    ========================================== */
 
 .markdown-rendered input[type="checkbox"] {
-    accent-color: var(--pink-medium);
+    accent-color: var(theme-primary-medium);
 }
 
 .markdown-source-view.mod-cm6
 input[type="checkbox"] {
-    accent-color: var(--pink-medium);
+    accent-color: var(theme-primary-medium);
 }

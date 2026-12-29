@@ -6,10 +6,10 @@
 :root {
     /* PURPLE */
     --purple-darkest: #58105E;
-    --purple-dark: #81217F;
-    --purple-medium: #AD36A5;
+    --purple-dark: #71346F;
+    --purple-medium: #98509A;
     --purple-light: #AD72B5;
-
+  
     /* PINK */
     --pink-dark: #D94B9D;
     --pink-medium: #F06AB5;
@@ -40,6 +40,24 @@
     --table-header-text: var(--purple-light);
     --table-row-alt: #24182D;
 
+   /* HEADINGS */
+    --background-h1: var(--pink-light);
+    --background-h2: var(--purple-light);
+    --background-h3: var(--pink-medium);
+    --background-h4: var(--purple-medium);
+    --background-h5: var(--pink-dark);
+    --background-h6: var(--purple-dark);
+
+  
+    /* Colors */
+    --theme-primary: var(--purple-dark);
+    --theme-primary-medium: var(--purple-medium);
+    --theme-primary-light: var(--purple-light);
+    --theme-secondary: var(--pink-dark);
+    --theme-secondary-medium: var(--pink-medium);
+    --theme-secondary-light: var(--pink-light);
+
+  
     /* TEXT */
     --text-normal: #EDE4EF;
     --text-muted: #B9A9BE;
@@ -81,6 +99,23 @@
     --table-header-text: var(--pink-light);
     --table-row-alt: #F0E8F1;
 
+    /* HEADINGS */
+    --background-h1: var(--purple-dark);
+    --background-h2: var(--pink-dark);
+    --background-h3: var(--purple-medium);
+    --background-h4: var(--pink-medium);
+    --background-h5: var(--purple-light);
+    --background-h6: var(--pink-light);
+
+    /* Colors */ 
+    --theme-primary: var(--pink-dark);
+    --theme-primary-medium: var(--pink-medium);
+    --theme-primary-light: var(--pink-light);
+    --theme-secondary: var(--purple-dark);
+    --theme-secondary-medium: var(--purple-medium);
+    --theme-secondary-light: var(--purple-light);
+
+  
     /* TEXT */
     --text-normal: #332638;
     --text-muted: #78677D;
