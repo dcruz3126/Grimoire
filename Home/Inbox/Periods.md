@@ -9,7 +9,7 @@ do projected periods make new notes?
 start
 end 
 list of symptoms 
-
+Period number this year
 
 ### Note body
 general notes
