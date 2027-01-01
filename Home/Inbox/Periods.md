@@ -16,3 +16,11 @@ general notes
 images, links etc 
 changes or deviations 
 recent diet 
+
+
+
+### projected
+start
+end
+actual
+cycle length

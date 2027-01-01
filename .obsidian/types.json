@@ -10,6 +10,10 @@
     "rcp_plan": "checkbox",
     "rcp_skip_ing": "checkbox",
     "qty": "number",
-    "min": "number"
+    "min": "number",
+    "p_start_date": "text",
+    "p_end_date": "text",
+    "p_symptoms": "multitext",
+    "p_number": "text"
   }
 }
