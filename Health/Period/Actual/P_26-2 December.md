@@ -7,3 +7,9 @@ p_symptoms:
   - Burning
 notes: I ate shrimp 3 days before, was constipated and bloated the whole time
 ---
+
+
+this is other text to make sure it doesnt get deleted 
+
+<!-- PROJECTION_LOG_START -->
+<!-- PROJECTION_LOG_END -->
