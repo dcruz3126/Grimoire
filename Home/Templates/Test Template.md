@@ -1,0 +1,3 @@
+<%*
+tR += "TEMPLATER TEST WORKED";
+%>
